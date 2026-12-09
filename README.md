@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234799-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4799)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) affirmative resolution of **Section 3.2(b), Question (Q)** from Erhard Neher, *Steinberg groups for Jordan pairs — an introduction with open problems* (`arXiv:1901.01313v1`, `ARXM-30122`).
 

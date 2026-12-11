@@ -1,0 +1,23 @@
+{
+  "title": "Central Closedness of Rank-One Steinberg Groups for Division Jordan Algebras (arXiv:1901.01313v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) affirmative resolution of Section 3.2(b), Question (Q) from Erhard Neher, Steinberg groups for Jordan pairs — an introduction with open problems (arXiv:1901.01313v1, ARXM-30122).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1901.01313",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
